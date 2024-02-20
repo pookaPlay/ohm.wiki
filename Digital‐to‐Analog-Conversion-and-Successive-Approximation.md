@@ -1,0 +1,3 @@
+![image](https://github.com/pookaPlay/ohm/assets/17442142/d2674ce2-5bac-4cda-8f0e-ee63003c06b5)
+
+The basic idea behind the A/D converter (left in the Figure) is to perform a binary search to match the analog input value to an incrementally constructed representation as a binary string. This process is controlled by the successive approximation register and proceeds most significant bit (MSB) first.  Note, that the analog input signals must be sampled-and-held for the K clock cycles required to produce a K-bit binary encoding. 
