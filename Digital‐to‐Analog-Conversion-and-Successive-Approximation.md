@@ -1,4 +1,4 @@
-One of the key components in the OHM node, is a bit-serial circuit for Stack Filters introduced by Chen [1]. They describe their circuit as an extension, or generalization, of success approximation analog-to-digital conversion. We try to summarize their narrative here because it's so cool, but readers should check out the paper. 
+One of the key components in the OHM node, is a bit-serial circuit for [Stack Filters](https://github.com/pookaPlay/ohm/wiki/Stack-Filters-and-Weighted-Order-Statistics) introduced by Chen [1]. They describe their circuit as an extension, or generalization, of success approximation analog-to-digital conversion. We try to summarize their narrative here because it's so cool, but readers should check out the paper. 
 
 
 ![image](https://github.com/pookaPlay/ohm/assets/17442142/f724bc27-cc0a-4223-be71-662077bc14e3)
