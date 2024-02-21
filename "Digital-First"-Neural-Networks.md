@@ -7,7 +7,7 @@ That said, we suggest there is still plenty of room at the bottom and still many
 Within this context, there is still much related work. A few of the ones we know about are listed below. 
 
 * Multiplier-free Neural Networks
-* Min/Max, Morphological Neural Networks (from nonlinear digital signal processing) 
+* Min/Max and Morphological Neural Networks
 * Binary (or Binarized) Neural Networks
 * Stochastic Bit Stream Neural Networks
 * Cell Matrix: https://songlinesystems.com/
