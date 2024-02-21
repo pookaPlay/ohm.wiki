@@ -2,6 +2,7 @@
 ## Technical Descriptions
 [Ordered Hypothesis Machine (OHM) Neural Network Node] (https://github.com/pookaPlay/ohm/wiki/Ordered-Hypothesis-Machines)
 
-## Some Motivation
+## Background
+https://github.com/pookaPlay/ohm/wiki/The-Problem-with-Digital-Neuromorphic-Computing-Today
 
-## Some Background
+
