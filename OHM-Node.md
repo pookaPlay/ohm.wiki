@@ -10,5 +10,6 @@ The lsb2msb and msb2lsb components handle the "reversing" and are implemented wi
 
 ![image](https://github.com/pookaPlay/ohm/assets/17442142/2016fbcb-d800-401c-a1ff-2a6736917eab)
 
-![image](https://github.com/pookaPlay/ohm/assets/17442142/8a2feaa4-ff79-46cf-baf4-4affba800ac1)
+
+![image](https://github.com/pookaPlay/ohm/assets/17442142/f33c45cf-50e4-4dc4-8992-fae92ad45bdc)
 
