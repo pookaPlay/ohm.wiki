@@ -1,6 +1,6 @@
 ## Technical Description
 
-[Ordered Hypothesis Machine (OHM) Neural Network Node](https://github.com/pookaPlay/ohm/wiki/Ordered-Hypothesis-Machines)
+[OHM Node](https://github.com/pookaPlay/ohm/wiki/OHM-Node)
 
 ## Background Material
 
