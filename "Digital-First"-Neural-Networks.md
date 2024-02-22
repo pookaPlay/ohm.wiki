@@ -2,7 +2,7 @@ The idea of a “digital first” neural network has a long history starting (pe
 
 Note, as the Cellular Automata size increases there is more incentive to look at asynchronous communication patterns. Recent Spiking Neural Network accelerators have evolved into dedicated devices for this type of "high-level" computation. Asynchronous packet-based communication is a great way to approach computational neuroscience, graph neural networks and graphical models and these devices, and the research that comes out of using them, will help in a wide range of applications. 
 
-That said, we suggest there is still plenty of room at the bottom and still many opportunities for machine learning to make better use of the digital systolic machines that we have available. These lower-level synchronous devices are most likely to benefit applications close to streaming high-density sensors and data sources. 
+That said, we suggest there is still plenty of room at the bottom and still many opportunities for machine learning to make better use of the digital systolic machines that we have available. These lower-level synchronous devices are most likely to benefit applications close to streaming high sample rate, high density sensors and data sources. 
 
 Within this context, there is still much related work. A few of the ones we know about are listed below. 
 
