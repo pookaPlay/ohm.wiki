@@ -12,7 +12,7 @@
 
 [Stack Filters](https://github.com/pookaPlay/ohm/wiki/Stack-Filters-and-Weighted-Order-Statistics)
 
-[Is the classifier itself continuous or discrete?](https://github.com/pookaPlay/ohm/wiki/Is-the-machine-learning-model-itself-continuous-or-discrete%3F)
+[Is the Classifier itself Continuous or Discrete?](https://github.com/pookaPlay/ohm/wiki/Is-the-machine-learning-model-itself-continuous-or-discrete%3F)
 
 ## Motivation
 
