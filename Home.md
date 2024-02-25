@@ -12,6 +12,8 @@
 
 [Stack Filters](https://github.com/pookaPlay/ohm/wiki/Stack-Filters-and-Weighted-Order-Statistics)
 
+[Is your classifier continuous or discrete?](https://github.com/pookaPlay/ohm/wiki/Is-the-machine-learning-model-itself-continuous-or-discrete%3F)
+
 ## Motivation
 
 [The Problem with Spikes](https://github.com/pookaPlay/ohm/wiki/The-Problem-with-Digital-Neuromorphic-Computing-Today)
