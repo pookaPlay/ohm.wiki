@@ -1,1 +1,1 @@
-[Next Page >](./"Digital-First"-Neural-Networks)
+[< Previous Page](./Home) | [Home](./Home) | [Next Page >](./"Digital-First"-Neural-Networks)
