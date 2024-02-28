@@ -1,4 +1,4 @@
-![image](https://github.com/pookaPlay/ohm/assets/17442142/31b08640-b9fd-454d-9af4-2015ffe0ab0b)
+![image](https://github.com/pookaPlay/ohm/assets/17442142/5acbab1e-a0fb-43c2-b87d-f2ecfd3cea3a)
 
 The figure shows another way to think about and/or implement a network of OHM nodes. In this figure we
 put all the local FILO memory stacks in one place and compute the OHM Node outputs in two passes:
