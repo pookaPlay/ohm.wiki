@@ -1,6 +1,6 @@
 ![image](https://github.com/pookaPlay/ohm/assets/17442142/5acbab1e-a0fb-43c2-b87d-f2ecfd3cea3a)
 
-The figure shows another way to think about and/or implement a network of OHM nodes. In this figure we
+The figure shows one way to think about and/or implement a network of OHM nodes. In this figure we
 put all the local FILO memory stacks in one place and compute the OHM Node outputs in two passes:
 
 1. LSB pass: You can think of the LSB computation as feature extraction, or input embedding. It can increase the number of bits used in the representation. For example, adding two K-bit numbers produces a (K+1)-bit sum. The figure also highlights that there are two different types of data involved in the LSB computation: input data and weights. Our initial work will treat these differently (as is done in machine learning) but this distinction may not be necessary. Note, we use the term weights but the parameters we are currently focused on might be better described as bias terms, or offsets. 
