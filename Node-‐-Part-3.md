@@ -1,5 +1,5 @@
 Here we look more closely at the Positive Boolean Function (PBF) in [Node Part 2](https://github.com/pookaPlay/ohm/wiki/Node-%E2%80%90-Part-2). 
-The figure below shows bit-serial computation nodes for the linearly separable PBFs. 
+The figure below shows bit-serial computation nodes for linearly separable PBFs. 
 
 ![image](https://github.com/pookaPlay/ohm/assets/17442142/14df78b5-eb85-4398-b88e-d82aa620c497)
 
