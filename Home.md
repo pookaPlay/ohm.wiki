@@ -1,10 +1,11 @@
 ## Technical Description
 
-[OHM Node](https://github.com/pookaPlay/ohm/wiki/OHM-Node)
-
-[OHM Dataflow](https://github.com/pookaPlay/ohm/wiki/OHM-Dataflow)
-
-[Compute Blocks](https://github.com/pookaPlay/ohm/wiki/LSB-and-MSB-Compute-Blocks)
+[Dataflow - Part 1](https://github.com/pookaPlay/ohm/wiki/OHM-Dataflow)
+[Dataflow - Part 2](https://github.com/pookaPlay/ohm/wiki/OHM-Dataflow)
+[Dataflow - Part 3](https://github.com/pookaPlay/ohm/wiki/OHM-Dataflow)
+[Node - Part 1](https://github.com/pookaPlay/ohm/wiki/OHM-Node)
+[Node - Part 2](https://github.com/pookaPlay/ohm/wiki/OHM-Node)
+[Node - Part 3](https://github.com/pookaPlay/ohm/wiki/OHM-Node)
 
 ## Background Material
 
