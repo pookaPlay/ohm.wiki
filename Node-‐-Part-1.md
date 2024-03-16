@@ -10,4 +10,5 @@ The MSB computation implements a Stack Filter with 2*D inputs and produces one o
 
 ![image](https://github.com/pookaPlay/ohm/assets/17442142/2016fbcb-d800-401c-a1ff-2a6736917eab)
 
+Code for this example is in test_OHM_WOS.py
 
