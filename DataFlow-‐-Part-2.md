@@ -6,5 +6,5 @@ The choice depends (in part) on how many parameters we want to use for the OHM n
 
 [A picture of the Order Statistic PBF](https://github.com/pookaPlay/ohm/wiki/Node-%E2%80%90-Part-3) 
 
-The sorting network example is implemented in [test_RUN_SORT_NETWORK.py](../blob/main/test_RUN_OHMS.py)
+The sorting network example is implemented in [test_RUN_SORT_NETWORK.py](src/bls/test_RUN_SORT_NETWORK.py)
 
