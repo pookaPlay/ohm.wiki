@@ -5,6 +5,4 @@ The figure below shows bit-serial computation nodes for linearly separable PBFs.
 
 On the left is the case used for the figure in [DataFlow](https://github.com/pookaPlay/ohm/wiki/Dataflow-%E2%80%90-Part-2). Each node has a single parameter $thresh$ that controls which order statistic is selected (from the maximum to the minimum). The computation is efficiently implemented with a binary adder tree that has $log(D)$ internal state and updates in 1 clock cycle. 
 
-On the right is a more general class of PBFs defined by introducing $D$ additional parameters (or weights). In the figure we set the original threshold to zero - largely to ignore it, but the topic will come up again later!
-
-
+On the right is a more general class of PBFs defined by introducing $D$ additional parameters (or weights). In the figure we set the original threshold to zero (we ignore it for now). 
