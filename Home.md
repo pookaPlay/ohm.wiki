@@ -4,8 +4,6 @@
 
 [Dataflow - Part 2](https://github.com/pookaPlay/ohm/wiki/Dataflow-%E2%80%90-Part-2)
 
-[Dataflow - Part 3](https://github.com/pookaPlay/ohm/wiki/Dataflow-%E2%80%90-Part-3)
-
 [Node - Part 1](https://github.com/pookaPlay/ohm/wiki/Node-%E2%80%90-Part-1)
 
 [Node - Part 2](https://github.com/pookaPlay/ohm/wiki/Node-%E2%80%90-Part-2)
