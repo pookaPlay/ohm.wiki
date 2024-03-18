@@ -14,6 +14,6 @@ On the right is a more general class of PBFs defined by introducing $D$ addition
 
 Note, that instead of using a single parameter to specify a threshold (as we did on the left) we could use it to select which weight should be non-zero. This corresponds to a multiplexer, and if we vary that free parameter from 0 at the top to $N-1$ at the bottom then it would look something like the figure below. In this case it doesn't really matter if the computation happens in MSB or LSB order. 
 
-![image](https://github.com/pookaPlay/ohm/assets/17442142/e2a7c334-a740-4fbb-9abe-6d3d3ee86f93)
+![image](https://github.com/pookaPlay/ohm/assets/17442142/014acbab-750e-4691-8437-fbd8ad230866)
 
 The sorting network example is implemented in test_RUN_SORT_NETWORK.py 
