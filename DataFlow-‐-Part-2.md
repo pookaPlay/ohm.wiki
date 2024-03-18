@@ -4,11 +4,9 @@ In this figure we imagine a fully connected set of OHM nodes, where the number o
 
 The choice depends (in part) on how many parameters we want to use for the OHM node. For example, in the figure we imagine the simplest case where there is one integer parameter for the OHM node which corresponds to the threshold of an Order Statistic. Enumerating this node parameter with the position in the array results in the complete sort shown. That is, the top node $w_0=0$ implements a maximum and the bottom node $w_{N-1}=N-1$ implements a minimum. 
 
-The figure below shows bit-serial Stack Filter nodes for linearly separable PBFs. The delta symbols correspond to "sticky" input latches. 
+The figure below shows bit-serial Stack Filter nodes for linearly separable PBFs. The delta symbols correspond to "sticky" input latches. On the left each node has a single parameter $thresh$ that controls which order statistic is selected (from the maximum to the minimum). The computation is implemented with a binary adder tree that has $log(D)$ internal state and updates in 1 clock cycle. 
 
 ![image](https://github.com/pookaPlay/ohm/assets/17442142/d5b70154-6d33-4a1f-a4be-2745e00b109f)
-
-On the left each node has a single parameter $thresh$ that controls which order statistic is selected (from the maximum to the minimum). The computation is efficiently implemented with a binary adder tree that has $log(D)$ internal state and updates in 1 clock cycle. 
 
 On the right is a more general class of PBFs defined by introducing $D$ additional parameters (or weights). In the figure we set the original threshold to zero (we ignore it for now). Note in the picture, the 'X' multiplication symbol is in fact a binary AND with no internal state, while the $+$ addition symbol represents a bit-serial adder with $1$-bit internal state. One of the reasons it's confusing is because the picture doesn't capture the fact that the weight parameters could be represented with more than a single bit. 
 
