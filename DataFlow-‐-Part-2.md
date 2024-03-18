@@ -12,6 +12,7 @@ On the left each node has a single parameter $thresh$ that controls which order 
 
 On the right is a more general class of PBFs defined by introducing $D$ additional parameters (or weights). In the figure we set the original threshold to zero (we ignore it for now). Note in the picture, the 'X' multiplication symbol is in fact a binary AND with no internal state, while the $+$ addition symbol represents a bit-serial adder with $1$-bit internal state. One of the reasons it's confusing is because the picture doesn't capture the fact that the weight parameters could be represented with more than a single bit. 
 
-Note, that instead of using a single parameter to specify a threshold (as we did on the left) we could use it to select which weight should be non-zero. This corresponds to a multiplexer, and if we vary that free parameter from 0 at the top to $N-1$ at the bottom then it would look something like the figure below. 
+Note, that instead of using a single parameter to specify a threshold (as we did on the left) we could use it to select which weight should be non-zero. This corresponds to a multiplexer, and if we vary that free parameter from 0 at the top to $N-1$ at the bottom then it would look something like the figure below. In this case it doesn't really matter if the computation happens in MSB or LSB order. 
 
-![image](https://github.com/pookaPlay/ohm/assets/17442142/44318fb6-a852-4b40-9336-e93618087c94)
+![image](https://github.com/pookaPlay/ohm/assets/17442142/e2a7c334-a740-4fbb-9abe-6d3d3ee86f93)
+
