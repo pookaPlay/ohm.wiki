@@ -9,4 +9,4 @@ An outstanding question is how many parameters we want to use for the Stack Filt
 
 On the right in the figure above is a more general class of PBFs defined by introducing $D$ parameters (or weights). In the figure we set the original threshold to zero (we ignore it for now). Note, that instead of using a single parameter to specify a threshold (as we did on the left) we could use it to select which weight should be non-zero. This corresponds to a multiplexer, and if we vary that free parameter from 0 at the top to $N-1$ at the bottom then it would look something like the figure below. In this case it doesn't really matter if the computation happens in MSB or LSB order. 
 
-![image](https://github.com/pookaPlay/ohm/assets/17442142/132d7e98-602b-47be-a9c2-d3f774d9141f)
+![image](https://github.com/pookaPlay/ohm/assets/17442142/abb25025-8e77-41ab-a6ed-3578162817cb)
