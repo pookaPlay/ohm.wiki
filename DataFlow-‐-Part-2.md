@@ -1,4 +1,5 @@
-![image](https://github.com/pookaPlay/ohm/assets/17442142/0c9bfb75-1608-4c2b-990a-f4c86b23e725)
+![image](https://github.com/pookaPlay/ohm/assets/17442142/43d19ca3-91da-4b6b-9570-b2a49e6220a1)
+
 
 In this figure we imagine a fully connected set of OHM nodes, where the number of nodes is equal to the input dimension. In the figure, the fully connected layer is operating on the same input embedding, but this does not have to be the case. 
 
