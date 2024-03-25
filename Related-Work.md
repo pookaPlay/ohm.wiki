@@ -1,5 +1,5 @@
-Tropical geometry (sub-field of “algebraic geometry”)..   
-A more modern/general view of the lattice and set theory behind morphological neural nets and non-linear signal processing (OHM)...  
+Tropical geometry (sub-field of “algebraic geometry”)... a more modern/general view of the lattice and set 
+theory behind morphological neural nets and non-linear signal processing (OHM)...  
 
 https://arxiv.org/abs/1805.07091
 
