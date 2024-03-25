@@ -24,7 +24,7 @@
 
 [Digital-First Neural Networks](https://github.com/pookaPlay/ohm/wiki/%22Digital-First%22-Neural-Networks)
 
-[Related Work]
+[Related Work](https://github.com/pookaPlay/ohm/wiki/Related-Work)
 
 ## Publications
 
