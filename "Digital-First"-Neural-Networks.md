@@ -6,13 +6,4 @@ That said, we suggest there is still plenty of room at the bottom and still many
 
 The OHM story starts with [Analog-to-Digital Conversion](https://github.com/pookaPlay/ohm/wiki/Digital%E2%80%90to%E2%80%90Analog-Conversion-and-Successive-Approximation). 
 
-Some of the other approaches in this area include:
-* Multiplier-free Neural Networks
-* Min/Max and Morphological Neural Networks
-* Binary (or Binarized) Neural Networks
-* Stochastic Bit Stream Neural Networks
-* Cell Matrix: https://songlinesystems.com/
-
-
-
 
