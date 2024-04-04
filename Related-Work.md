@@ -4,7 +4,7 @@ An incomplete list of some of the related work.
 
 Most relevant are Morphological Neural Networks, Min-Max Neural Networks and other methods that came out of non-linear digital signal processing. Tropical geometry (sub-field of “algebraic geometry”) could be a more modern/general view of the lattice and set theory math that was used in non-linear signal processing:
 * [Maragos review paper](https://ieeexplore.ieee.org/abstract/document/9394420)
-* [Recent work](https://proceedings.mlr.press/v80/zhang18i/zhang18i.pdf) in this area is now motivated by ReLU and the connection to piecewise linear models.
+* [Application to ReLU Deep Nets](https://proceedings.mlr.press/v80/zhang18i/zhang18i.pdf) 
 
 ## Binary (or Binarized) Neural Networks
 
