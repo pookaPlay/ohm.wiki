@@ -8,7 +8,7 @@ Most relevant are Morphological Neural Networks, Min-Max Neural Networks and oth
 
 ## Binary (or Binarized) Neural Networks
 
-This is a shorter-term, very active area of research: take existing foundation models and compress them to reduce computation. 
+This is a shorter-term, very active area of research: take existing foundation models and compress them to reduce computation. Maragos et. al. show promising results using tropical geometry for this problem.   
 
 ## Stochastic Bit Stream Neural Networks and Spiking models
 
