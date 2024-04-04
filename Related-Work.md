@@ -10,8 +10,10 @@ Most relevant are Morphological Neural Networks, Min-Max Neural Networks and oth
 
 This is a shorter-term, very active area of research: take existing foundation models and compress them to reduce computation. 
 
-## Stochastic Bit Stream Neural Networks and Spiking models: Very similar in spirit to OHM, but typically start with an inefficient representation i.e. O(N) (in time) instead of the O(logN) achieved with binary encoding. 
+## Stochastic Bit Stream Neural Networks and Spiking models
 
-## EEXIST and CellMatrix
+Very similar in spirit to OHM, but typically start with an inefficient representation i.e. O(N) (in time) instead of the O(logN) achieved with binary encoding. 
+
+## EEXIST and the Cell Matrix
 
 (EEXIST)[https://songlinesystems.com/] focuses on a continuous space and time model. But from a Neural Network perspective it also has an inspirational unsupervised adaptation rule!  
