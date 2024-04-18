@@ -2,11 +2,11 @@ Update rules for parameters associated with the linearly separable PBF:
 
 $$ y = I(wx-t) $$
 
-Updates to adjust each parameter at the current time-step: 
+Updates to adjust the threshold look like: 
 
 $$ t'= t + \Delta t$$
 
-The smallest update would be: 
+We consider w and t as positive integers, and the smallest update is: 
 
 $$ \Delta t \in \{ -1, 0, 1 \} $$
 
