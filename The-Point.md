@@ -25,9 +25,12 @@ $$-2^{k-1}-1 ... 2^{k-1}-1$$
 
 If the data really was uniformly distributed across this representation, we might expect the PTF output rate to be 50% because the Stack Filter output is one of the inputs and each bit represents 50% of the input space. 
 
-In practice, presetting "extents" of data can be problematic, and in many cases, the crux of the problem. Data is full of low-probability outliers and 3 sigma is usually not enough. Getting these extents right beforehand is particularly important for Analog-to-Digital Conversion at the sensor. In this case, the extents could be set much higher, underutilizing the MSBs and the expected PTF output would be <50%. 
+In practice, presetting "extents" of data can be problematic, and in many cases, the crux of the problem. Data is full of low-probability outliers and 3 sigma is usually not enough. Getting these extents right beforehand is particularly important for Analog-to-Digital Conversion at the sensor. In this case, the extents could be set much higher, underutilizing the MSBs and the expected PTF output would be <50%. At the other extreme, we set the extents too low, we clip the data, and the expected output would be >50%. 
 
-* Bias Weight Updates: 
+* Decreasing the threshold (underutilizing MSBs case) moves the Stack Filter output closer to the Maximum. 
+* Increasing the threshold (overutilized case) moves output closer to the Minimum.
+
+
 
 ## Associative Memory 
 
