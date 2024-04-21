@@ -26,6 +26,8 @@
 
 [Related Work](https://github.com/pookaPlay/ohm/wiki/Related-Work)
 
+[No really, what is the point?]
+
 ## Publications
 
 [Weighted order statistic classifiers with large rank-order margin](https://github.com/pookaPlay/ohm/blob/main/doc/pubs/wosc.pdf), R. Porter, D. Hush, D. Eads, J. Theiler, International Conference on Machine Learning, ICML-2003.
