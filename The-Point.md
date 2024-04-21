@@ -4,7 +4,7 @@ This is a sandbox for playing with machine learning ideas in space, time and pre
 
 ## Variable precision
 
-* The "Bit-Serial Binary-Encoded" Stack Filter seems best for D >> K compared to the Stack Index Filter
+* The "Bit-Serial Binary-Encoded Stack Filter" seems most efficient for D >> K (compared to Stack Index Filter)
 
 ## Sub-threshold precision and costs
 
