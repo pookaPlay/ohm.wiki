@@ -18,7 +18,7 @@ Online parameter updates find local minima, or semi-stable regions, of parameter
 
 The simplest possible update might be to lower the threshold when the PTF output is 0 and increase the threshold when the PTF output is 1. This rule will find the threshold value for which the expected output of the PTF over a particular dataset is approximately 50%. 
 
-The PTF is sub-threshold so the PTF output statistics depend not only on the data but also on the precision of the binary coded representation. 
+The PTF is sub-threshold so the PTF output statistics depend not only on the data but also on the efficiency of the binary coded representation. 
 The number of bits in the binary encoding fixes the maximal extents of the data. In experiments we typically start with real-valued data where each dimension has the same extents -3.0 -> 3.0 and we map this to K bits:
 
 $$-2^{k-1}-1 ... 2^{k-1}-1$$ 
