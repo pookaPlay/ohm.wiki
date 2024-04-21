@@ -12,7 +12,11 @@ This is a sandbox for playing with machine learning ideas in space, time and pre
 
 ## Unsupervised Adaptation rules
 
-* PTF Updates: These are sub-threshold (within byte) updates. Threshold and Weight parameters play different roles here.   
+Online parameter updates find local minima, or semi-stable regions, of parameter space. 
+
+* PTF Threshold Update: The simplest possible update might be to lower the threshold when the PTF output is 0 and increase the threshold when the PTF output is 1. This rule will find the threshold value for which the expected output of the PTF over a particular dataset is approximately 50%. 
+
+Note, that the PTF is sub-threshold so the PTF output statistics depend not only on the data but also on the precision of the binary coded representation. If the data were uniformly distributed across the input space...
 
 * Bias Weight Updates: 
 
