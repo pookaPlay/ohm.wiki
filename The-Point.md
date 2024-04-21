@@ -1,14 +1,16 @@
 This is a sandbox for playing with machine learning ideas in space, time and precision. This is a list of directions (past, present and future) that still seem interesting. 
 
-## Associative Memory
-
-## Variable precision
+## Playing with precision
 
 * The "Bit-Serial Binary-Encoded Stack Filter" seems most efficient for D >> K (compared to Stack Index Filter)
 
-## Sub-threshold precision and costs
+| Function | Weights   | Ticks Above | Ticks Below |
+| -------- | --------  | ----------- | ----------- |
+| MAX      | W=1, T=1  | 1..D*       | Data        |
+| MED      | W=1, T=D/2| D*          | log(D)      |
+| MUX      | W         | 0           | D           |
 
-Bit-rates and compression 
+## Associative Memory
 
 ## Unsupervised Adaptation rules
 
