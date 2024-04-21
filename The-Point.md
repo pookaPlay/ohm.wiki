@@ -2,7 +2,7 @@ This is a sandbox for playing with machine learning ideas in space, time and pre
 
 ## Playing with precision
 
-* The "Bit-Serial Binary-Encoded Stack Filter" seems most efficient for D >> K (compared to Stack Index Filter)
+* The "Bit-Serial Binary-Encoded Stack Filter" is most efficient for D >> K (compared to Stack Index Filter)
 
 | Function | Weights   | Ticks Above | Ticks Below |
 | -------- | --------  | ----------- | ----------- |
