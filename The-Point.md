@@ -22,7 +22,7 @@ $$-2^{k-1}-1 ... 2^{k-1}-1$$
 
 If the data really was uniformly distributed across this representation, we might expect the PTF output rate to be 50% because the Stack Filter output is one of the inputs and each bit represents 50% of the input space. 
 
-In practice, predicting "extents" (the dynamic range) of data can be problematic, and in many cases, the crux of the problem. Data is full of low-probability outliers and 3 sigma is usually not enough. Getting these extents right beforehand is particularly important for Analog-to-Digital Conversion at the sensor. In this case, the extents could be set much higher at the cost of underutilizing the MSBs. At the other extreme, reducing the extents too much, means increasing the amount of data that gets clipped. 
+In practice, predicting "extents" (the dynamic range) of data can be problematic, and in many cases, the crux of the problem. Data is full of low-probability outliers and 3 sigma is usually not enough. Getting these extents right beforehand is particularly important for Analog-to-Digital Conversion at the sensor. In this case, the extents could be set much higher at the cost of underutilizing the MSBs. At the other extreme, reducing the extents too much, means increasing the amount of data that gets clipped. We note that in these two cases the expected PTF output should still be 50% - we simply sign extend the data when underutilizing the MSBs, and clipping leads to an equal increase in the number of samples that are "all 1" or "all 0" (the max and min extents). 
 
 ### PTF Weight Update
 
