@@ -10,15 +10,17 @@ This is a sandbox for playing with machine learning ideas in space, time and pre
 | MED      | W=1, T=D/2| D*          | log(D)      |
 | MUX      | W         | 0           | D           |
 
-## Associative Memory
-
 ## Unsupervised Adaptation rules
 
 * PTF Updates: These are sub-threshold (within byte) updates. Threshold and Weight parameters play different roles here.   
 
-* Bias Weight Updates: These 
+* Bias Weight Updates: 
 
-## Learning
+## Associative Memory 
+
+* Simple (one pass) memorization rules for learning Bias parameters. 
+
+## PTF Learning
 * Lots of prior work
 
 
