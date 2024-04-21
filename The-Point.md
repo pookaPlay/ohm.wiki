@@ -1,6 +1,4 @@
-The repo is a sandbox for playing with machine learning ideas in space, time and precision. 
-
-This is a list of directions and topics (past, present and future) that still seem interesting (in some way). 
+The repo is a sandbox for playing with machine learning ideas in space, time and precision. This is a list of directions (past, present and future) that seem interesting. 
 
 ## Associative Memory
 
