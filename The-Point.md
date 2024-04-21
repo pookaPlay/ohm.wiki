@@ -21,7 +21,7 @@ The simplest possible update might be to lower the threshold when the PTF output
 The PTF is sub-threshold so the PTF output statistics depend not only on the data but also on the precision of the binary coded representation. 
 The number of bits in the binary encoding fixes the maximal extents of the data. In experiments we typically start with real-valued data where each dimension has the same extents -3.0 -> 3.0 and we map this to K bits:
 
-$$-(2^{k-1}-1) -> 2^{k-1}-1$$ 
+$$-(2^{k-1}-1) --> 2^{k-1}-1$$ 
 
 If the data really was uniformly distributed across this representation, we might expect the PTF output rate to be 50% because the Stack Filter output is one of the inputs. 
 
