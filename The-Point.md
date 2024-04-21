@@ -22,11 +22,11 @@ Online parameter updates find local minima, or semi-stable regions, of parameter
 
 ### PTF Threshold Update
 
-The simplest possible update might be to lower the threshold when the PTF output is 0 and increase the threshold when the PTF output is 1. This rule will find the threshold value for which the expected output of the PTF over a particular dataset is approximately 50%. This might actually be reasonable if the dataset is uniformly distributed across it's full extent because the Stack Filter output is one of the inputs, and each bit represents 50% of the input space. 
+The simplest possible update might be to lower the threshold when the PTF output is 0 and increase the threshold when the PTF output is 1. This rule will find the threshold value for which the expected output of the PTF over a particular dataset is approximately 50%. This might actually be reasonable if the dataset is uniformly distributed across it's full extent. This is because the Stack Filter output is one of the inputs, and each bit represents 50% of the input space. 
 
 We note that these statistics are not changed by the two cases mentioned previously: 
 1. Sign extending data to underutilized MSBs introduces equal numbers if 1's and 0's. 
-2. cCipping leads to an equal increase in the number of samples that are "all 1" or "all 0" (the max and min extents). 
+2. Clipping leads to an equal increase in the number of samples that are "all 1" or "all 0" (the max and min extents). 
 
 ### PTF Weight Update
 
