@@ -26,7 +26,7 @@
 
 [Related Work](https://github.com/pookaPlay/ohm/wiki/Related-Work)
 
-[No really, what is the point?]
+[What is the point?](https://github.com/pookaPlay/ohm/wiki/The-Point)
 
 ## Publications
 
