@@ -1,4 +1,4 @@
-The repo is a sandbox for playing with machine learning ideas in space, time and precision. This is a list of directions (past, present and future) that seem interesting. 
+This is a sandbox for playing with machine learning ideas in space, time and precision. This is a list of directions (past, present and future) that still seem interesting. 
 
 ## Associative Memory
 
@@ -12,13 +12,11 @@ Bit-rates and compression
 
 ## Unsupervised Adaptation rules
 
-* PTF Updates 
+* PTF Updates: These are sub-threshold (within byte) updates. Threshold and Weight parameters play different roles here.   
 
-On the relationship between the threshold update and weight update.
+* Bias Weight Updates: These 
 
-* Bias Weight Updates
-
-## * Learning
-
+## Learning
+* Lots of prior work
 
 
