@@ -33,11 +33,10 @@ In practice, presetting "extents" of data can be problematic, and in many cases,
 
 ### PTF Weight Update
 
-Depending on the data and the efficiency of the representation, the threshold will go on random walks of various lengths, and eventually run into the threshold's extent. The family of Stack Filters defines extents for the threshold at a minimum of T=1 (assuming >= threshold) and a maximum of Tmax=Sum(weights). Outside of this range the Stack Filter output will not necessarily be one of the inputs. To keep the threshold within this range we must enhance our update rule:
-* When the threshold is 1, and the update is to decrease, increase the weight associated with the MIN input. 
-* When the threshold is TMax, and the update is to increase, increase the weight associated with the MAX input. 
+Depending on the data and the efficiency of the representation, the threshold will go on random walks of various lengths, and eventually run into the threshold's extent. The family of Stack Filters defines extents for the threshold at a minimum of T=0 and a maximum of T=TMax=Sum(weights)-1. Outside of this range the Stack Filter output will not necessarily be one of the inputs. To keep the threshold within this range we must enhance our update rule:
+* When the threshold is 0, and the update is to decrease, increase the weight associated with the MIN input. 
+* When the threshold is TMax-1, and the update is to increase, increase the weight associated with the MAX input. 
 
-The simplest possible up
 
 ## Associative Memory 
 
