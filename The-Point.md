@@ -16,16 +16,13 @@ Online parameter updates find local minima, or semi-stable regions, of parameter
 
 ### PTF Threshold Update
 
-The simplest possible update might be to lower the threshold when the PTF output is 0 and increase the threshold when the PTF output is 1. This rule will find the threshold value for which the expected output of the PTF over a particular dataset is approximately 50%. 
-
-The PTF is sub-threshold so the PTF output statistics depend not only on the data but also on the efficiency of the binary coded representation. 
-The number of bits in the binary encoding fixes the maximal extents of the data. In experiments we typically start with real-valued data where each dimension has the same extents -3.0 -> 3.0 and we map this to K bits:
+The simplest possible update might be to lower the threshold when the PTF output is 0 and increase the threshold when the PTF output is 1. This rule will find the threshold value for which the expected output of the PTF over a particular dataset is approximately 50%. The number of bits in the binary encoding fixes the maximal extents of the data. In experiments we typically start with real-valued data where each dimension has the same extents -3.0 -> 3.0 and we map this to K bits:
 
 $$-2^{k-1}-1 ... 2^{k-1}-1$$ 
 
 If the data really was uniformly distributed across this representation, we might expect the PTF output rate to be 50% because the Stack Filter output is one of the inputs and each bit represents 50% of the input space. 
 
-In practice, presetting "extents" of data can be problematic, and in many cases, the crux of the problem. Data is full of low-probability outliers and 3 sigma is usually not enough. Getting these extents right beforehand is particularly important for Analog-to-Digital Conversion at the sensor. In this case, the extents could be set much higher at the cost of underutilizing the MSBs. 
+In practice, predicting "extents" (the dynamic range) of data can be problematic, and in many cases, the crux of the problem. Data is full of low-probability outliers and 3 sigma is usually not enough. Getting these extents right beforehand is particularly important for Analog-to-Digital Conversion at the sensor. In this case, the extents could be set much higher at the cost of underutilizing the MSBs. At the other extreme, reducing the extents too much, means increasing the amount of data that gets clipped. 
 
 ### PTF Weight Update
 
