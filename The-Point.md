@@ -6,8 +6,8 @@ This is a sandbox for playing with machine learning ideas in space, time and pre
 
 | Function | Weights   | Ticks Above | Ticks Below |
 | -------- | --------  | ----------- | ----------- |
-| MAX      | W=1, T=1  | 1..D*       | Data        |
-| MED      | W=1, T=D/2| D*          | log(D)      |
+| MAX      | W=1, T=1  | 1           | log(D)      |
+| MED      | W=1, T=D/2| D/2         | log(D)      |
 | MUX      | W         | 0           | D           |
 
 ## Unsupervised Adaptation rules
