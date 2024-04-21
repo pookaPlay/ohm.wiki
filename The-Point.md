@@ -23,7 +23,7 @@ The number of bits in the binary encoding fixes the maximal extents of the data.
 
 $$-2^{k-1}-1 ... 2^{k-1}-1$$ 
 
-If the data really was uniformly distributed across this representation, we might expect the PTF output rate to be 50% because the Stack Filter output is one of the inputs. 
+If the data really was uniformly distributed across this representation, we might expect the PTF output rate to be 50% because the Stack Filter output is one of the inputs and each bit represents 50% of the input space. 
 
 
 * Bias Weight Updates: 
