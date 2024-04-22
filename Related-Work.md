@@ -1,6 +1,6 @@
 An incomplete list of some of the related work. 
 
-## Min/Max and Morphological Neural Networks
+## Morphological Networks and Tropical Geometry
 
 Most relevant are Morphological Neural Networks, Min-Max Neural Networks and other methods that came out of non-linear digital signal processing. Tropical geometry (sub-field of “algebraic geometry”) could be a more modern/general view of the lattice and set theory math that was used in non-linear signal processing:
 * [Maragos review paper](https://ieeexplore.ieee.org/abstract/document/9394420) and [talk on the topic](https://www.youtube.com/watch?v=mDheYMtRM28).
