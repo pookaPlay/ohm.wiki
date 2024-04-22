@@ -10,19 +10,10 @@
 
 [Node - Part 3](https://github.com/pookaPlay/ohm/wiki/Node-%E2%80%90-Part-3)
 
-## Background Material
+[Background](https://github.com/pookaPlay/ohm/wiki/Background)
 
-[Analog to Digitial Conversion](https://github.com/pookaPlay/ohm/wiki/Digital%E2%80%90to%E2%80%90Analog-Conversion-and-Successive-Approximation)
+[Motivation](https://github.com/pookaPlay/ohm/wiki/Motivation)
 
-[Stack Filters](https://github.com/pookaPlay/ohm/wiki/Stack-Filters-and-Weighted-Order-Statistics)
-
-[Is the Classifier itself Continuous or Discrete?](https://github.com/pookaPlay/ohm/wiki/Is-the-machine-learning-model-itself-continuous-or-discrete%3F)
-
-## Motivation
-
-[The Problem with Spikes](https://github.com/pookaPlay/ohm/wiki/The-Problem-with-Digital-Neuromorphic-Computing-Today)
-
-[Digital-First Neural Networks](https://github.com/pookaPlay/ohm/wiki/%22Digital-First%22-Neural-Networks)
 
 [Related Work](https://github.com/pookaPlay/ohm/wiki/Related-Work)
 
