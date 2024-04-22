@@ -1,23 +1,14 @@
 ## Technical Description
 
-[Dataflow - Part 1](https://github.com/pookaPlay/ohm/wiki/Dataflow-%E2%80%90-Part-1)
+[Dataflow]
 
-[Dataflow - Part 2](https://github.com/pookaPlay/ohm/wiki/Dataflow-%E2%80%90-Part-2)
-
-[Node - Part 1](https://github.com/pookaPlay/ohm/wiki/Node-%E2%80%90-Part-1)
-
-[Node - Part 2](https://github.com/pookaPlay/ohm/wiki/Node-%E2%80%90-Part-2)
-
-[Node - Part 3](https://github.com/pookaPlay/ohm/wiki/Node-%E2%80%90-Part-3)
+[Node]
 
 [Background](https://github.com/pookaPlay/ohm/wiki/Background)
 
-[Motivation](https://github.com/pookaPlay/ohm/wiki/Motivation)
-
-
 [Related Work](https://github.com/pookaPlay/ohm/wiki/Related-Work)
 
-[What is the point?](https://github.com/pookaPlay/ohm/wiki/The-Point)
+[What is the point exactly?](https://github.com/pookaPlay/ohm/wiki/The-Point)
 
 ## Publications
 
