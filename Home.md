@@ -1,8 +1,8 @@
 ## Technical Description
 
-[Dataflow]
+[Dataflow](https://github.com/pookaPlay/ohm/wiki/Dataflow)
 
-[Node]
+[Node](https://github.com/pookaPlay/ohm/wiki/Node)
 
 [Background](https://github.com/pookaPlay/ohm/wiki/Background)
 
