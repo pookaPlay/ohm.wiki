@@ -8,9 +8,8 @@ $$-2^{k-1}-1 ... 2^{k-1}-1$$
 
 In practice, predicting "extents" (the dynamic range) of data can be hard, and in many cases, the crux of the problem. Data is filled with low-probability outliers and 3 sigma is not enough! Getting these extents right beforehand is particularly important for Analog-to-Digital Conversion at the sensor. In this case, the extents could be set much higher at the cost of underutilizing the MSBs. At the other extreme, reducing the extents too much, means increasing the amount of data that gets clipped. 
 
-The bit-serial Stack Filter of D inputs is applied to binary encoded integers that are K-bits long. For each tick (of the clock) we run the PTF, starting with the MSB. The PTF itself is a binary function that could (should) be computed in 1 clock step [*]. 
+The bit-serial Stack Filter of D inputs is applied to binary encoded integers that are K-bits long. For each tick (of the clock) we run the PTF, starting with the MSB. The PTF itself is a binary function that could (should) be computed in 1 clock step [*], but this does get harder to do as D increases. In this sandbox we implement the PTF (a weighted sum with binary inputs) as a conditional bit-serial adder tree. This runs LSB-first and looks very similar to the OHM "feature extraction" stage, except one set of inputs is known to be binary valued. 
 
-[*] opportunity for analog, memristor type device here, and [ref] show threshold functions scale better with D.
 
 | Function | Weights   | Ticks Above | Ticks Below |
 | -------- | --------  | ----------- | ----------- |
@@ -18,7 +17,8 @@ The bit-serial Stack Filter of D inputs is applied to binary encoded integers th
 | MED      | W=1, T=D/2| D/2         | 1+log(D)      |
 | MUX      | W=D, T=D  | 0           | log(D)+log(D) |
 
-* The "Bit-Serial Binary-Encoded Stack Filter" is most efficient for D >> K (compared to Stack Index Filter)
+[*] opportunity for analog, memristor type device here, and [ref] show threshold functions scale better with D.
+[**] The "Bit-Serial Binary-Encoded Stack Filter" is most efficient for D >> K (compared to Stack Index Filter)
 
 ## Unsupervised Adaptation rules
 [Online parameter updates](https://github.com/pookaPlay/ohm/wiki/Unsupervised-Adaptation-Rules) find local minima, or semi-stable regions, of parameter space. 
