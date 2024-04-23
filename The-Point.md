@@ -16,7 +16,8 @@ In practice, predicting "extents" (the dynamic range) of data can be problematic
 
 * The "Bit-Serial Binary-Encoded Stack Filter" is most efficient for D >> K (compared to Stack Index Filter)
 
-## [Unsupervised Adaptation rules](https://github.com/pookaPlay/ohm/wiki/Unsupervised-Adaptation-Rules)
+## Unsupervised Adaptation rules
+[Online parameter updates](https://github.com/pookaPlay/ohm/wiki/Unsupervised-Adaptation-Rules) find local minima, or semi-stable regions, of parameter space. 
 
 ## Associative Memory 
 
