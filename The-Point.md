@@ -8,6 +8,8 @@ $$-2^{k-1}-1 ... 2^{k-1}-1$$
 
 In practice, predicting "extents" (the dynamic range) of data can be problematic, and in many cases, the crux of the problem. Data is full of low-probability outliers and 3 sigma is usually not enough. Getting these extents right beforehand is particularly important for Analog-to-Digital Conversion at the sensor. In this case, the extents could be set much higher at the cost of underutilizing the MSBs. At the other extreme, reducing the extents too much, means increasing the amount of data that gets clipped. 
 
+The bit-serial Stack Filter of D inputs is applied to binary encoded integers that are K-bits long. 
+
 | Function | Weights   | Ticks Above | Ticks Below |
 | -------- | --------  | ----------- | ----------- |
 | MAX      | W=1, T=1  | 1           | 1+log(D)      |
