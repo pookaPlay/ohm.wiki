@@ -14,7 +14,7 @@ This runs LSB-first and looks very similar to the OHM "feature extraction" stage
 | -------- | --------  | ----------- | ----------- |
 | MAX      | W=1, T=1  | 1           | 1+log(D)      |
 | MED      | W=1, T=D/2| D/2         | 1+log(D)      |
-| MUX      | W=D, T=D  | 0           | log(D)+log(D) |
+| MUX      | W=D, T=D  | D (or 0!)   | log(D)+log(D) |
 
 
 [*] opportunity for analog, memristor type device here, and [ref] show threshold functions scale better with D.
