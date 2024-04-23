@@ -12,11 +12,12 @@ This runs LSB-first and looks very similar to the OHM "feature extraction" stage
 
 | Function | Weights   | Ticks Above | Ticks Below |
 | -------- | --------  | ----------- | ----------- |
-| MAX      | W=1, T=1  | 1           | log(D)      |
-| MED      | W=1, T=D/2| D/2         | log(D)      |
-| MIN      | W=1, T=D  | 1           | log(D)      |
+| MAX      | W=1, T=1  | 1           | log(D)+1    |
+| MED      | W=1, T=D/2| D/2         | log(D)+1    |
+| MIN      | W=1, T=D  | 1           | log(D)+1    |
 | MUX      | W=D, T=D  | D (or 0!)   | log(D)+log(D) |
 
 
 [*] opportunity for analog, memristor type device here, and [ref] show threshold functions scale better with D.
+
 [**] The "Bit-Serial Binary-Encoded Stack Filter" is most efficient for D >> K (compared to Stack Index Filter)
