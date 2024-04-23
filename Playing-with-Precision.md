@@ -13,7 +13,7 @@ This runs LSB-first and looks very similar to the OHM "feature extraction" stage
 | Function | Weights   | Ticks Above | Ticks Below |
 | -------- | --------  | ----------- | ----------- |
 | MAX      | W=1, T=1  | 1           | log(D)+1    |
-| MED      | W=1, T=D/2| D/2         | log(D)+1    |
+| MED      | W=1, T=D/2| D           | log(D)+1    |
 | MIN      | W=1, T=D  | 1           | log(D)+1    |
 | MUX      | W=D, T=D  | D (or 0!)   | log(D)+log(D) |
 
