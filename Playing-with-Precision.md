@@ -6,7 +6,7 @@ In practice, predicting "extents" (the dynamic range) of data can be hard, and i
 
 The bit-serial Stack Filter of D inputs is applied to binary encoded integers that are K-bits long. For each tick (of the clock) we run the PTF, starting with the MSB. The PTF itself is a binary function that could (should) be computed in 1 clock step [*], but this does get harder to do as D increases. In this sandbox we implement the PTF (a weighted sum with binary inputs) as a conditional bit-serial adder tree. 
 
-![image](https://github.com/pookaPlay/ohm/assets/17442142/261fee50-42a7-4c94-8634-b1ee238d95e2)
+![image](https://github.com/pookaPlay/ohm/assets/17442142/5eb88372-cefc-4239-9e3e-087b7fc55efb)
 
 This runs LSB-first and looks very similar to the OHM "feature extraction" stage, except one set of inputs is known to be constant valued. One of the reasons to do it this way is to quantify different PTF parameter settings. 
 
