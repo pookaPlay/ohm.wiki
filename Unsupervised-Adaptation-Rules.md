@@ -1,5 +1,3 @@
-Online parameter updates find local minima, or semi-stable regions, of parameter space. 
-
 ### PTF Threshold Update
 
 The simplest possible update might be to lower the threshold when the PTF output is 0 and increase the threshold when the PTF output is 1. This rule will find the threshold value for which the expected output of the PTF over a particular dataset is approximately 50%. This might actually be reasonable if the dataset is uniformly distributed across it's full extent. This is because the Stack Filter output is one of the inputs, and each bit represents 50% of the input space. 
