@@ -10,12 +10,12 @@ The bit-serial Stack Filter of D inputs is applied to binary encoded integers th
 
 This runs LSB-first and looks very similar to the OHM "feature extraction" stage, except one set of inputs is known to be constant valued. One of the reasons to do it this way is to quantify different PTF parameter settings. In the figure, the input (and blue circuit) run MSB first, and for each bit, we run a LSB inner loop. We can then count how many clock ticks for different parameter settings to get a better idea of when the Stack Filter will stop early.  
 
-| Function | Weights   | MSB Ticks | LSB Ticks |
-| -------- | --------  | ----------- | ----------- |
-| MAX      | W=1, T=1  | 1           | log(D)+1    |
-| MED      | W=1, T=D/2| D           | log(D)+1    |
-| MIN      | W=1, T=D  | 1           | log(D)+1    |
-| MUX      | W=D, T=D  | D (or 0!)   | log(D)+log(D) |
+| Function | Weights   | Threshold | MSB Ticks | LSB Ticks |
+| -------- | --------  | --------- | --------- | --------- |
+| MAX      | W=1       | T=1      | 1           | log(D)+1    |
+| MED      | W=1       | T=D/2    | D           | log(D)+1    |
+| MIN      | W=1       | T=D      | 1           | log(D)+1    |
+| MUX      | W=D       | T=D      | D (or 0!)   | log(D)+log(D) |
 
 
 
