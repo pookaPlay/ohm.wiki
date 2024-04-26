@@ -8,9 +8,9 @@ The bit-serial Stack Filter of D inputs is applied to binary encoded integers th
 
 ![image](https://github.com/pookaPlay/ohm/assets/17442142/5eb88372-cefc-4239-9e3e-087b7fc55efb)
 
-This runs LSB-first and looks very similar to the OHM "feature extraction" stage, except one set of inputs is known to be constant valued. One of the reasons to do it this way is to quantify different PTF parameter settings. 
+This runs LSB-first and looks very similar to the OHM "feature extraction" stage, except one set of inputs is known to be constant valued. One of the reasons to do it this way is to quantify different PTF parameter settings. In the figure, the input (and blue circuit) run MSB first, and for each bit, we run a LSB inner loop. We can then count how many clock ticks for different parameter settings to get a better idea of when the Stack Filter will stop early.  
 
-| Function | Weights   | Ticks Above | Ticks Below |
+| Function | Weights   | MSB Ticks | LSB Ticks |
 | -------- | --------  | ----------- | ----------- |
 | MAX      | W=1, T=1  | 1           | log(D)+1    |
 | MED      | W=1, T=D/2| D           | log(D)+1    |
@@ -18,6 +18,7 @@ This runs LSB-first and looks very similar to the OHM "feature extraction" stage
 | MUX      | W=D, T=D  | D (or 0!)   | log(D)+log(D) |
 
 
-[*] opportunity for analog, memristor type device here, and [ref] show threshold functions scale better with D.
+
+[*] opportunity for the analog, memristor, unconventional device here!
 
 [**] The "Bit-Serial Binary-Encoded Stack Filter" is most efficient for D >> K (compared to Stack Index Filter)
