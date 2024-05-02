@@ -12,13 +12,13 @@ In the figure, the input (and blue circuit) run MSB first, and for each bit, we 
 
 | Function | Weights   | Threshold | MSB Ticks | LSB Ticks |
 | -------- | --------  | --------- | --------- | --------- |
-| MAX      | W=1       | T=1      | 1           | log(D)+1    |
+| MAX      | W=1       | T=1      | 1..D        | log(D)+1    |
 | MED      | W=1       | T=D/2    | D           | log(D)+1    |
-| MIN      | W=1       | T=D      | 1           | log(D)+1    |
-| MUX      | W=D       | T=D      | D (or 0!)   | log(D)+log(D) |
+| MIN      | W=1       | T=D      | 1..D        | log(D)+1    |
+| MUX      | W=D       | T=D      | 0           | log(D)+log(D) |
 
 
 
-[*] opportunity for the analog, memristor, unconventional device here!
+[*] opportunity for the analog/memristor/unconventional device here
 
 [**] The "Bit-Serial Binary-Encoded Stack Filter" is most efficient for D >> K (compared to Stack Index Filter)
