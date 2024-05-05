@@ -17,6 +17,9 @@ In the figure, the input (and blue circuit) run MSB first, and for each bit, we 
 | MIN      | W=1       | T=D      | 1..D        | log(D)+1    |
 | MUX      | W=D       | T=D      | 0           | log(D)+log(D) |
 
+The MUX seems like an interesting case and it can be identified in the more general weight setting pretty easily. 
+We could also generalize the notion of the MUX to a BI-MUX, TRI-MUX, in which case we look for the subset of inputs for which the minimum weight is larger than the maximum weight of the remaining inputs. With the right threshold, this means the Stack Filter output is guaranteed to be one of the subset. This could be used for lossless structural pruning of the network.  
+
 
 
 [*] opportunity for the analog/memristor/unconventional device here
