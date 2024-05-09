@@ -16,4 +16,5 @@ Note that the maximum threshold depends on the total weight so increasing any we
 
 ### Bias Update
 
+![image](https://github.com/pookaPlay/ohm/assets/17442142/8b6e0918-9efc-41fc-9548-f94ccf2688cd)
 Biases can be understood in terms of feature extraction
