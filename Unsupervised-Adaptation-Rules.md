@@ -16,6 +16,6 @@ Note that the maximum threshold depends on the total weight so increasing any we
 
 ### Bias Update
 
-![image](https://github.com/pookaPlay/ohm/assets/17442142/c678da54-0d3d-4824-b060-965e1a1b8bcd)
+![image](https://github.com/pookaPlay/ohm/assets/17442142/e817232e-b95e-4314-999e-94d8d2dbb2b2)
 
 Biases can be understood in terms of feature extraction. The bit-serial stack filter implements a recursive, uniform thresholding (think "grid-ification") of the input space in time. The picture shows the case for one variable with bit depth K=3. Note, we draw the 1 variable case in 2D because of the mirrored input space. 
