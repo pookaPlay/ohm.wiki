@@ -14,15 +14,6 @@ Depending on the data the threshold will go on random walks of various lengths, 
 
 Note that the maximum threshold depends on the total weight so increasing any weight increases the thresholds extent or dynamic-range. In the update rule, the MAX and MIN samples are the Stack Filter output when the threshold value is at the extents. 
 
-Update rules for parameters associated with the linearly separable PBF:
+### Bias Update
 
-$$ y = I(wx-t) $$
-
-Updates to adjust the threshold look like: 
-
-$$ t'= t + \Delta t$$
-
-We consider w and t as positive integers, and the smallest update is: 
-
-$$ \Delta t \in \{ -1, 0, 1 \} $$
-
+Biases can be understood in terms of feature extraction
