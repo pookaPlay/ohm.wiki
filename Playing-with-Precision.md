@@ -19,4 +19,4 @@ In the figure, the input (and blue circuit) run MSB first, and for each bit, we 
 
 The MUX can be identified in the more general weight setting pretty easily. This could be used for lossless structural pruning of the network. We could also generalize the notion of the MUX to a BI-MUX, TRI-MUX, in which case we look for subsets of inputs for which the minimum weight is larger than the maximum weight of the remaining inputs. With the right threshold, this means the Stack Filter output is guaranteed to be one from the subsets. To analyze this further it might be worth thinking about an edge (graph) representation for the Positive Threshold Function - connected components in weight space. 
 
-[*] opportunity for the analog/memristor/unconventional "sub-threshold" device here
+[*] opportunity for the analog/memristor/unconventional "sub-threshold" device.
