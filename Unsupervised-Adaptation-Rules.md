@@ -6,6 +6,13 @@ Biases can be understood in terms of feature extraction or embedding... or trans
 
 ### PTF Threshold Update
 
+Options for updating this threshold include:
+1. We could use the sign of the Stack Filter's output to drive the PTF and update after each sample, much like the bias. 
+2. Each sample has K-bits and we could use all K bits to help make the decision: only update if #1's > #0's.
+3. Similar to option 1, but in the binary domain, the PTF only updates on the 1st (MSB) of the K time steps. 
+4. Similar to 3, but the PTF updates on every time step.
+
+
 The simplest possible update might be to lower the threshold when the PTF output is 0 and increase the threshold when the PTF output is 1. This rule will find the threshold value for which the expected output of the PTF over a particular dataset is approximately 50%. This might actually be reasonable if the dataset is uniformly distributed across it's full extent. This is because the Stack Filter output is one of the inputs, and each bit represents 50% of the input space. 
 
 We note that these statistics are not changed by the two cases mentioned previously: 
