@@ -1,4 +1,4 @@
-The world is a pretty amazing place - the more we do or think about anything, the better we get at it and the more we know, and the more interesting and fun it becomes. This is a list of directions (past, present and future) that still seem interesting. 
+The world is a pretty amazing place - the more we do or think about anything, the more interesting and fun it becomes. This is a list of directions (past, present and future) that still seem interesting. 
 
 ## Playing with Precision
 
