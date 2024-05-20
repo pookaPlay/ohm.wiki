@@ -1,12 +1,12 @@
 ## Technical Description
 
-[Dataflow](https://github.com/pookaPlay/ohm/wiki/Dataflow)
-
-[Node](https://github.com/pookaPlay/ohm/wiki/Node)
-
 [Background](https://github.com/pookaPlay/ohm/wiki/Background)
 
 [Related Work](https://github.com/pookaPlay/ohm/wiki/%E2%80%9CDigital-First%E2%80%9D-Neural-Networks)
+
+[Dataflow](https://github.com/pookaPlay/ohm/wiki/Dataflow)
+
+[Node](https://github.com/pookaPlay/ohm/wiki/Node)
 
 [What is the point exactly?](https://github.com/pookaPlay/ohm/wiki/The-Point)
 
