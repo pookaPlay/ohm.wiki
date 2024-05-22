@@ -12,9 +12,9 @@ Options for updating this threshold include:
 3. Similar to option 1, but in the binary domain, the PTF only updates on the 1st (MSB) of the K time steps. 
 4. Similar to 3, but the PTF updates on every time step.
 
-Note for options 3 and 4, we are changing the PTF during the succussive approximation and so the Stack Filter output is no longer guaranteed to be one of the inputs. Case 3 is an example of a Generalized Stack Filter. For case 4, we need additional constraints on how the threshold changes.  
+Note for options 3 and 4, we are changing the PTF during the succussive approximation and so the Stack Filter output is no longer guaranteed to be one of the inputs. Case 3 is an example of a Generalized Stack Filter. For case 4, we need additional constraints on how the threshold changes to satisfy the stacking constraints.  
    
-The simplest possible update might be to lower the threshold when the PTF output is 0 and increase the threshold when the PTF output is 1. This rule will find the threshold value for which the expected output of the PTF over a particular dataset is approximately 50%. This might actually be reasonable if the dataset is uniformly distributed across it's full extent. This is because the Stack Filter output is one of the inputs, and each bit represents 50% of the input space. 
+Rule 2 will find the threshold value for which the expected output of the PTF over a particular dataset is approximately 50%. This might actually be reasonable if the dataset is uniformly distributed across its full extent. This is because the Stack Filter output is one of the inputs, and each bit represents 50% of the input space. 
 
 We note that these statistics are not changed by the two cases mentioned previously: 
 1. Sign extending data to underutilized MSBs introduces equal numbers of 1's and 0's. 
