@@ -1,13 +1,7 @@
-### Bias Update
-
-![image](https://github.com/pookaPlay/ohm/assets/17442142/be5a5d7c-d279-45fc-9c72-9807dfac0db4)
-
-Biases can be understood in terms of feature extraction or embedding... or translations that can be used to center the data within the extents of the representation. The bit-serial stack filter efficiently implements a recursive, uniform thresholding (think "grid-ification") of the input space by using time. The picture shows the case for one variable with bit depth K=3. Note, we draw the 1 variable case in 2D because of the mirrored input space. 
-
 ### PTF Threshold Update
 
 Options for updating this threshold include:
-1. We could use the sign of the Stack Filter's output to drive the PTF and update after each sample, much like the bias. 
+1. We could use the sign of the Stack Filter's output to drive the PTF and update after each sample. 
 2. Each sample has K-bits and we could use all K bits to help make the decision: only update if #1's > #0's.
 3. Similar to option 1, but in the binary domain, the PTF only updates on the 1st (MSB) of the K time steps. 
 4. Similar to 3, but the PTF updates on every time step.
@@ -27,3 +21,9 @@ Depending on the data the threshold will go on random walks of various lengths, 
 * When the threshold is TMax-1, and the update is to increase, increase the weight associated with the MIN input. 
 
 Note that the maximum threshold depends on the total weight so increasing any weight increases the thresholds extent or dynamic-range. In the update rule, the MAX and MIN samples are the Stack Filter output when the threshold value is at the extents. 
+
+### Bias Update
+
+![image](https://github.com/pookaPlay/ohm/assets/17442142/be5a5d7c-d279-45fc-9c72-9807dfac0db4)
+
+Biases can be understood in terms of feature extraction or embedding... or translations that can be used to center the data within the extents of the representation. The bit-serial stack filter efficiently implements a recursive, uniform thresholding ("grid-ification") of the input space by using time. The picture shows the case for one variable with bit depth K=3. Note, we draw the 1 variable case in 2D because of the mirrored input space. 
