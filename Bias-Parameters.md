@@ -5,6 +5,7 @@ Biases can be understood in terms of feature extraction or embedding... or trans
 ## Offline Learning Rules 
 
 Given data: 
+
 $$ 
 \{x(1), x(2), ..., x(N)\}, x \in R^D
 $$
@@ -20,6 +21,7 @@ x_Dx_1 & \cdots & x_Dx_D
 $$
 
 For morphological associative memories the matrix is based on pairwise differences:
+
 $$
 \begin{bmatrix}
 x_1 - x_1 & \cdots & x_1-x_D \\
