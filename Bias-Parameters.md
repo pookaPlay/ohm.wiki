@@ -2,3 +2,32 @@ Biases can be understood in terms of feature extraction or embedding... or trans
 
 ![image](https://github.com/pookaPlay/ohm/assets/17442142/be5a5d7c-d279-45fc-9c72-9807dfac0db4)
 
+## Offline Learning Rules 
+
+Given data: 
+$$ 
+\{x(1), x(2), ..., x(N)\}, x \in R^D
+$$
+
+We can accumulate an "outer product" of each sample, across the dataset. For example, the covariance matrix accumulates the pairwise products and averages the value across the dataset:
+
+$$
+\begin{bmatrix}
+x_1x_1 & \cdots & x_1x_D \\
+\vdots & \ddots & \vdots \\
+x_Dx_1 & \cdots & x_Dx_D
+\end{bmatrix}
+$$
+
+For morphological associative memories the matrix is based on pairwise differences:
+$$
+\begin{bmatrix}
+x_1 - x_1 & \cdots & x_1-x_D \\
+\vdots & \ddots & \vdots \\
+x_D - x_1 & \cdots & x_D - x_D
+\end{bmatrix}
+$$
+
+The standard Morphological Associative Memory calculates the maximum (or minimum) across the dataset. 
+
+
