@@ -50,7 +50,8 @@ $$
 
 Note, if you fed this output back into the MAM as an input then *I'm pretty sure* it outputs the same thing... (it converges in one step). This is partly why the MAM is interesting and potentially useful as an associative memory. 
 
-In experiments we explore a more general model where the Minimum is a special case of a Weighted Order Statistic or Stack Filter. One reason to do this comes from our analogy to the correlation matrix. In that case, we use the mean sample value for each pairwise term. In this case, we use the median sample value for each pairwise difference.
+In experiments we explore a more general model where the Minimum is a special case of a Weighted Order Statistic or Stack Filter. One reason to do this comes from our analogy to the correlation matrix. Instead of using the sample mean for each pairwise term, we consider using the sample median for each pairwise difference.
+
 
 
 
