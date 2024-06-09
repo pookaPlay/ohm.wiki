@@ -33,7 +33,7 @@ $$
 The standard Morphological Associative Memory (MAM) calculates the maximum (or minimum) across the dataset. That is, a MAM is defined by D morphological neurons, each with D inputs, for a total of D^2 parameters stored in a matrix B:
 
 $$
-b_{ij}=\bigwedge_{n=1}^{N}x_i - x_j
+b_{ij}=\bigwedge_{n=1}^{N}x_i(n) - x_j(n)
 $$
 
 The feed-forward MAM is applied to a new data sample
