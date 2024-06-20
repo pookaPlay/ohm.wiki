@@ -21,7 +21,7 @@ The figure shows the relationship for a Stack Filter with three inputs 7, 5 and 
 
 In the figure below we show the Stack Filter Integer <-> Binary Domain relationship for the subset of linearly separable positive Boolean functions. This is a linear function with positive weights, applied to binary inputs, and then thresholded (also called a threshold logic gate). 
 
-![image](https://github.com/pookaPlay/ohm/assets/17442142/dd7bf5df-de0f-408a-be28-d96d064a4eba)
+[[images/WosFilter.png]]
 
 ## Is the Classifier itself Continuous or Discrete?
 
@@ -31,6 +31,4 @@ The table gives an OHM centric view of machine learning methods for binary class
 
 As per usual with discussions of continuous and discrete things, it's never quite that simple and the approaches are closely related. Successful algorithms often use a combination of both approaches to mitigate different sources of error e.g. random forest type classifiers. 
 
-![image](https://github.com/pookaPlay/ohm/assets/17442142/cacda0dd-ed8a-4451-875d-5254a57aae28)
-
-
+[[images/DiscreteClassifiers.png]]
