@@ -1,0 +1,7 @@
+pandoc -f markdown+smart --template=templates/acm-pandoc-conf.tex -t latex -o test.tex TestInclude.md Background.md Bias-Parameters.md
+xelatex test.tex
+
+
+
+
+

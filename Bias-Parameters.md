@@ -1,3 +1,5 @@
+# Bias Parameters
+
 Biases can be understood in terms of feature extraction or embedding... or translations that can be used to center the data within the extents of the representation. The bit-serial stack filter efficiently implements a recursive, uniform thresholding ("grid-ification") of the input space by using time. The picture shows the case for one variable with bit depth K=3. Note, we draw the 1 variable case in 2D because of the mirrored input space. 
 
 ![image](https://github.com/pookaPlay/ohm/assets/17442142/be5a5d7c-d279-45fc-9c72-9807dfac0db4)
@@ -20,7 +22,7 @@ x_Dx_1 & \cdots & x_Dx_D
 \end{bmatrix}
 $$
 
-For morphological associative memories the matrix is based on pairwise differences:
+For a Morphological Associative Memory (MAM) the matrix is based on pairwise differences:
 
 $$
 \begin{bmatrix}
@@ -30,7 +32,7 @@ x_D - x_1 & \cdots & x_D - x_D
 \end{bmatrix}
 $$
 
-The standard Morphological Associative Memory (MAM) calculates the maximum (or minimum) across the dataset. That is, a MAM is defined by D morphological neurons, each with D inputs, for a total of D^2 parameters stored in a matrix B:
+The standard MAM calculates the maximum (or minimum) across the dataset. That is, a MAM is defined by D morphological neurons, each with D inputs, for a total of D^2 parameters stored in a matrix B:
 
 $$
 b_{ij}=\bigwedge_{n=1}^{N}x_i(n) - x_j(n)
