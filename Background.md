@@ -1,4 +1,6 @@
-# Analog to Digitial Conversion
+# Background
+
+## Analog to Digitial Conversion
 
 The main component in the OHM node, is a bit-serial circuit for Stack Filters introduced by Chen [1]. They describe their circuit as an extension, or generalization, of Successive Approximation analog-to-digital conversion. We try to summarize their narrative here because it's so cool, but check out the paper. 
 
@@ -9,7 +11,7 @@ The idea behind the successive approximation ADC on the left is to perform a bin
 
 At the time of publication, Chen observed that successive approximation A/D converters were the most widely used of all known A/D conversion techniques, providing relatively high speeds with a small circuit size. This seems still true today (to which extent I have no clue) but successive approximation A/D converters are available in large numbers in most Field Programmable Gate Arrays - a 2020 Xilix FPGA had 64 successive approximation ADCs providing 14-bit accuracy at 5G samples/s [don't trust me!]. 
 
-# Stack Filters
+## Stack Filters
 
 Stack Filters are generalizations of the median and other order statistics and provide a useful connection between binary domain signal processing and integer domain signal processing. There is a one-to-one correspondence between the set of Positive Boolean Functions (PBF) and the set of Stack Filters. 
 
@@ -21,7 +23,7 @@ In the figure below we show the Stack Filter Integer <-> Binary Domain relations
 
 ![image](https://github.com/pookaPlay/ohm/assets/17442142/dd7bf5df-de0f-408a-be28-d96d064a4eba)
 
-# Is the Classifier itself Continuous or Discrete?
+## Is the Classifier itself Continuous or Discrete?
 
 The table gives an OHM centric view of machine learning methods for binary classification. The analogy, which starts with generalizations of the median and how they parallel generalizations of the mean, was stolen from [Arce]. The analogy really only applies to real-valued Binary classification problems:  problems where the x inputs are real-valued and the y output is one of two classes {0,1}. For these machine learning problems, classifiers typically fall into one of two types:
 1. Continuous classifiers use a real-valued function and then threshold the function to produce a class output. 
