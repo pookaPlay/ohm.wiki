@@ -6,7 +6,7 @@ In practice, predicting "extents" (the dynamic range) of data can be hard, and i
 
 The bit-serial Stack Filter of D inputs is applied to binary encoded integers that are K-bits long. For each tick (of the clock) we run the PTF, starting with the MSB. The PTF itself is a linearly separable binary function that could (should) be computed in 1 clock step [*], but this does get harder to do as D increases. The PTF is a weighted sum with binary inputs which can be implemented with a bit-serial conditional adder tree. 
 
-![image](https://github.com/pookaPlay/ohm/assets/17442142/5eb88372-cefc-4239-9e3e-087b7fc55efb)
+[[images/MsbLsb.png]]
 
 In the figure, the input (and blue circuit) run MSB first, and for each bit, we run a LSB inner loop. We can then count how many clock ticks for different parameter settings to get a better idea of when the Stack Filter will stop early.  
 
