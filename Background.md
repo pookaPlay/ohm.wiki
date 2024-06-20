@@ -1,5 +1,3 @@
-# Background
-
 ## Analog to Digitial Conversion
 
 The main component in the OHM node, is a bit-serial circuit for Stack Filters introduced by Chen [1]. They describe their circuit as an extension, or generalization, of Successive Approximation analog-to-digital conversion. We try to summarize their narrative here because it's so cool, but check out the paper. 
