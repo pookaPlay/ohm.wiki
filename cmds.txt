@@ -1,4 +1,7 @@
-pandoc -f markdown+smart --template=templates/acm-pandoc-conf.tex -t latex -o test.tex TestInclude.md Background.md Bias-Parameters.md
+pandoc -f markdown+smart --template=templates/acm-pandoc-conf.tex -t latex -o test.tex FrontMatter.md Background.md Bias-Parameters.md
+
+pandoc Background.md --citeproc --from=markdown+tex_math_single_backslash+tex_math_dollars -t latex -o test.tex
+
 xelatex test.tex
 
 
