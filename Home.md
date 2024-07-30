@@ -2,7 +2,7 @@
 
 [Background](https://github.com/pookaPlay/ohm/wiki/Background)
 
-[Related Work](https://github.com/pookaPlay/ohm/wiki/%E2%80%9CDigital-First%E2%80%9D-Neural-Networks)
+[Related Work](https://github.com/pookaPlay/ohm/wiki/Digital-First-Neural-Networks)
 
 [Dataflow](https://github.com/pookaPlay/ohm/wiki/Dataflow)
 
