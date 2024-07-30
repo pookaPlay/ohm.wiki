@@ -21,7 +21,7 @@ The figure shows the relationship for a Stack Filter with three inputs 7, 5 and 
 
 In the figure below we show the Stack Filter Integer <-> Binary Domain relationship for the subset of linearly separable positive Boolean functions. This is a linear function with positive weights, applied to binary inputs, and then thresholded (also called a threshold logic gate). 
 
-[[images/WosFilter.png]]
+![image](images/WosFilter.png)
 
 ## Is the Classifier itself Continuous or Discrete?
 
