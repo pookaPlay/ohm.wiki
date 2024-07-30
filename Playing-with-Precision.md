@@ -8,7 +8,7 @@ The bit-serial Stack Filter of D inputs is applied to binary encoded integers th
 
 [[images/MsbLsb.png]]
 
-In the figure, the input (and blue circuit) run MSB first, and for each bit, we run a LSB inner loop. We can then count how many clock ticks for different parameter settings to get a better idea of when the Stack Filter will stop early.  
+In the figure, the input (and blue circuit) run MSB first, and for each bit, we run a LSB inner loop. We can then count how many clock ticks for different parameter settings to get a better idea of when the Stack Filter can stop early.  
 
 | Function | Weights   | Threshold | MSB Ticks | LSB Ticks |
 | -------- | --------  | --------- | --------- | --------- |

@@ -1,1 +1,3 @@
-![image](https://github.com/user-attachments/assets/a806ec68-c6cf-4186-a0ab-4f71bb5ec4dc)
+![image](images/Network.png)
+One important thing missing from this network view is the precision.
+ 
