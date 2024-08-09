@@ -1,6 +1,5 @@
 
 ![image](images/SortNet.png)
 
-A key model parameter shown in the figure is the node fan-in (F). Another model choice determines what nodes do at the boundaries which might wrap (as in figure), reflect or have constant value. 
+In the figure, the data moves from the input on the left to the final output on the right. Each ohm node can take upto 2*(K+1) time steps, where K is the precision (bit-width) of the input. The LSB pass implements addition and takes K+1 steps to maintain full precision and the MSB pass implements the Stack filter and can take upto K+1 additional steps. The node fan-in (F) is an important model parameter. As is the boundary beahvior which could wrap, reflect or have constant value. 
 
-One important parameter missing from the figure is time and precision (K). This is important when we start considering early stopping within network nodes.
