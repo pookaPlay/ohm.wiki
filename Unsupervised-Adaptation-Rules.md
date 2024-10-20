@@ -22,3 +22,14 @@ Depending on the data the threshold will go on random walks of various lengths, 
 
 Note that the maximum threshold depends on the total weight so increasing any weight increases the thresholds extent or dynamic-range. In the update rule, the MAX and MIN samples are the Stack Filter output when the threshold value is at the extents. 
 
+### BIAS Weight Update
+
+Potential directions include:
+1. Use the bias to help differentiate identical inputs. Identical (or redundant) inputs mean there is never one input remaining and therefore the ohm node will take the full K time steps (bits).
+
+2. Bias updates help maintain a steady state associated with sample statistics. This could be an online version of batch learning ideas assoicated with the median. 
+
+3. Bias parameters could be exemplar/example based. This is basically 2 but with slightly different motivation and perhaps just the min/max associative memory approach.
+
+
+
