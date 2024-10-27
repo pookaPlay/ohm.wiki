@@ -27,5 +27,5 @@ Very similar in spirit to OHM, but typically start with an inefficient represent
 
 ### EEXIST and the Cell Matrix
 
-[EEXIST](https://songlinesystems.com/) focuses on a continuous space and time model. But from a Neural Network perspective it also has an inspirational unsupervised adaptation rule!  
+[EEXIST](https://songlinesystems.com/) focuses on a continuous space and time model that has a lot in common with OHM. From a Neural Network perspective EEXIST has an inspirational unsupervised adaptation rule!
 
