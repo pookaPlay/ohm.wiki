@@ -1,4 +1,4 @@
-## Part 1
+## OHM Node
 The Bit-Serial implementation of OHM Neural Networks reduces to a very simple data-flow architecture where data bit-streams alternate between least-significant-bit (LSB) and most-significant-bit (MSB) computation. The figure shows the main components in the OHM Node. 
 
 [[images/Node1.png]]
@@ -7,23 +7,11 @@ The inputs to the OHM node are LSB-first two's complement bitstreams. The LSB co
 
 [[images/Node2.png]]  
 
-The MSB computation implements a Stack Filter with 2*D inputs and produces one of these inputs as an output. Depending on the data, the MSB computation can sometimes identify which is the correct input in fewer than k+1 bits and stop early. The lsb2msb and msb2lsb components handle the "reversing" and are implemented with 2 time multiplexed First-In-Last-Out (FILO) stacks shown in the figure below.  
-
-[[images/Node3.png]] 
+The MSB computation implements a Stack Filter with 2*D inputs and produces one of these inputs as an output. Depending on the data, the MSB computation can sometimes identify which is the correct input in fewer than k+1 bits and stop early. 
 
 Code for this example is in test_OHM_WOS.py
 
-## Part 2
-
-Given how similar the dataflow architecture is for both LSB and MSB computations, we compare what the computational blocks look like. 
-
-[[images/NodeComparison.png]] 
-
-For 2 inputs both circuits can be described by the functional diagram in the top-left. Z is a 1-bit local state and f and g are Boolean functions. For the LSB adder, Z is the carry-bit. For the MSB computation, Z is the "sticky latch" and f is any Positive Boolean Function. 
-
-On the right in the figure is what happens when you add more inputs to the MSB computation: the local state is associated with a particular input and each new input adds an additional bit (O(D)). This is different to how the LSB computation scales with fan-in which requires O(logD) additional bits for the adder tree. 
-
-## Part 3
+## PTF
 
 The figure below shows bit-serial Stack Filters for two different linearly separable Positive Boolean Function (PBF) classes. 
 
@@ -34,10 +22,4 @@ On the left, each node has a single parameter $thresh$ that controls which order
 On the right is a more general class of PBFs defined by introducing $D$ additional parameters (or weights). In the figure we set the original threshold to zero (we ignore it for now). 
 
 The picture needs to be fixed: the 'X' multiplication symbol is, in fact, a binary AND (with no internal state) while the $+$ addition symbol represents a bit-serial adder with $1$-bit internal state! The fundamental problem with figure is that it doesn't show what happens with time... 
-
-## Part 4
-
-The PTF..
- 
-The computation is implemented with a binary adder tree that has $log(D)$ internal state and updates in 1 clock cycle. 
 
