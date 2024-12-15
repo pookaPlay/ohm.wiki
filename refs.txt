@@ -1,0 +1,6 @@
+Morphological Neural Networks
+
+Bipolar Morphological Neural Networks: Gate-Efficient Architecture for Computer Vision
+
+Morphological Network: How Far Can We Go with Morphological Neurons?
+https://arxiv.org/abs/1901.00109
