@@ -8,7 +8,6 @@
 
 [Node](https://github.com/pookaPlay/ohm/wiki/Node)
 
-[What is the point exactly?](https://github.com/pookaPlay/ohm/wiki/The-Point)
 
 ## Publications
 
