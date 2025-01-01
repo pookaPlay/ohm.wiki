@@ -8,9 +8,6 @@ That said, we suggest there is still plenty of room at the bottom and still many
 
 An incomplete list of some of the related work. 
 
-### Recent and Random
-* [KAN Networks](https://arxiv.org/html/2404.19756v1) also focus on learning the nonlinearity with fixed summation as the only multi-input operation. 
-
 ### Morphological Networks and Tropical Geometry
 
 Most relevant are Morphological Neural Networks, Min-Max Neural Networks and other methods that came out of non-linear digital signal processing. Tropical geometry (sub-field of “algebraic geometry”) could be a more modern/general view of the lattice and set theory math that was used in non-linear signal processing:
@@ -29,3 +26,6 @@ Very similar in spirit to OHM, but typically start with an inefficient represent
 
 [EEXIST](https://songlinesystems.com/) focuses on a continuous space and time model that has a lot in common with OHM. From a Neural Network perspective EEXIST has an inspirational unsupervised adaptation rule!
 
+### Recent and Random
+* [KAN Networks](https://arxiv.org/html/2404.19756v1) also focus on learning the nonlinearity with fixed summation as the only multi-input operation. 
+* [Bit-Serial Adder trees](https://dl.acm.org/doi/pdf/10.1145/3490422.3502352) from  FPGA ’22, Multi-input Serial Adders for FPGA-like Computational Fabric, Herman Schmit, Matthew Denton
